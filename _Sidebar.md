@@ -1,0 +1,11 @@
+[Home](Home)
+
+- [Installation](Installation)
+- [Configuration](Configuration)
+- [Layout and Motion](Layout-and-Motion)
+- [Appearance](Appearance)
+- [Input and Bindings](Input-and-Bindings)
+- [Window Rules](Window-Rules)
+- [Displays](Displays)
+- [Services and Locking](Services-and-Locking)
+- [Desktop widgets](Desktop-Widgets)

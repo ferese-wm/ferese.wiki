@@ -1,0 +1,56 @@
+# Installation
+
+## Build and install
+
+Requirements (Fedora package names):
+
+- Rust 1.93+ and Cargo.
+- Build tools: `gcc`, `gcc-c++`, `cmake`, `make`, `pkgconf-pkg-config`.
+- Wayland and input: `wayland-devel`, `libxkbcommon-devel`, `libinput-devel`.
+- Graphics: `libdrm-devel`, `mesa-libgbm-devel`, `mesa-libEGL-devel`.
+- Session and fonts: `systemd-devel`, `libseat-devel`, `fontconfig-devel`.
+- Installation: `desktop-file-utils`, `dbus`.
+- Default terminal: `foot` (or configure another terminal).
+- Optional: `zenity` for wallpaper browsing, `swayidle` for idle actions,
+  and `swaylock` or `swaylock-effects` for locking.
+
+From the checkout, run as your normal user:
+
+```sh
+./scripts/install.sh
+```
+
+The script builds locked release binaries, then requests elevation to install.
+It preserves your configuration and other desktop sessions. Log out and select
+**Ferese** at the login screen. Upgrades require logging out and back in too.
+
+```sh
+./scripts/install.sh --dry-run
+./scripts/install.sh --offline --release-id my-build
+./scripts/install.sh --skip-build
+```
+
+Use `--help` for all options. New configs can be copied from
+`/usr/local/lib/ferese/current/config.example.toml` to
+`~/.config/ferese/config.toml`. See [Configuration](Configuration).
+
+## Preview and logs
+
+Run `ferese-session --nested` inside an existing Wayland desktop. For a hardware
+session, use the login screen or a spare TTY; never run Ferese as root or start
+its DRM backend inside an active graphical session.
+
+Logs are stored in `${XDG_STATE_HOME:-~/.local/state}/ferese/`. Keep an existing
+desktop available while testing scaling, monitor hotplug, suspend and locking.
+
+## Logout and recovery
+
+Save your work before **Super+Shift+E** or `feresectl exit`: logout is immediate.
+If frozen, switch to another TTY with Ctrl+Alt+F1–F12, terminate the specific
+Ferese process, and select your other desktop on the next login. Restarting SDDM
+also ends other sessions, so avoid it with unsaved work.
+
+Installed binaries live in `/usr/local/lib/ferese/releases/`. While Ferese is
+stopped, select a retained release with the `current` symlink; `previous` points
+to the prior installation. To hide the session option, move
+`/usr/share/wayland-sessions/ferese.desktop` out of that directory.
