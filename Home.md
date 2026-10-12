@@ -5,7 +5,6 @@
 - [Installation](https://github.com/ferese-wm/ferese/wiki/Installation): install dependencies, log in, preview changes, update and recover a session.
 - [Why Ferese](https://github.com/ferese-wm/ferese/wiki/Why-Ferese): window layouts and a shared theme for the desktop.
 - [Screenshots](https://github.com/ferese-wm/ferese/wiki/Screenshots): see the themes, overview and shell controls.
-
 - [Live Activities](https://github.com/ferese-wm/ferese/wiki/Live-Activities): show running commands in the panel, configure detection and troubleshoot missing tasks.
 - [Shortcuts and gestures](https://github.com/ferese-wm/ferese/wiki/Shortcuts-and-Gestures): keyboard navigation, moving and resizing with Super-drag, and window grouping.
 - [Lock screen](https://github.com/ferese-wm/ferese/wiki/Lock-Screen): change its appearance, set up automatic locking and configure display sleep.
@@ -15,17 +14,22 @@
 
 ## Configuration
 
-- [Configuration](https://github.com/ferese-wm/ferese/wiki/Configuration): KDL syntax, loading and validation.
-- [Layout](https://github.com/ferese-wm/ferese/wiki/Configuration#layout): scrolling columns and tree tiling.
-- [Animations](https://github.com/ferese-wm/ferese/wiki/Configuration#animations): speed, reduced motion and spring settings.
-- [Appearance](https://github.com/ferese-wm/ferese/wiki/Configuration#appearance): themes, wallpaper and window focus effects.
-- [Workspaces](https://github.com/ferese-wm/ferese/wiki/Configuration#workspaces).
-- [Input](https://github.com/ferese-wm/ferese/wiki/Configuration#input).
-- [Commands and bindings](https://github.com/ferese-wm/ferese/wiki/Configuration#commands-and-bindings), including named binding modes.
-- [Window rules](https://github.com/ferese-wm/ferese/wiki/Configuration#window-rules).
-- [Displays](https://github.com/ferese-wm/ferese/wiki/Configuration#displays).
-- [Panel configuration](https://github.com/ferese-wm/ferese/wiki/Panel-Configuration): panel styles, groups, items and Morph.
-- [Idle inhibition](https://github.com/ferese-wm/ferese/wiki/Configuration#idle-inhibition).
+- [Introduction](https://github.com/ferese-wm/ferese/wiki/Configuration): KDL syntax, loading and validation.
+- [Layout](https://github.com/ferese-wm/ferese/wiki/Configuration-Layout).
+- [Animations](https://github.com/ferese-wm/ferese/wiki/Configuration-Animations).
+- [Appearance](https://github.com/ferese-wm/ferese/wiki/Configuration-Appearance).
+- [Workspaces](https://github.com/ferese-wm/ferese/wiki/Configuration-Workspaces).
+- [Input](https://github.com/ferese-wm/ferese/wiki/Configuration-Input).
+- [Commands and bindings](https://github.com/ferese-wm/ferese/wiki/Configuration-Bindings).
+- [Window rules](https://github.com/ferese-wm/ferese/wiki/Configuration-Window-Rules).
+- [Outputs](https://github.com/ferese-wm/ferese/wiki/Configuration-Outputs).
+- [Panels](https://github.com/ferese-wm/ferese/wiki/Configuration-Panel).
+- [Panel options and examples](https://github.com/ferese-wm/ferese/wiki/Panel-Configuration).
+- [Status controls](https://github.com/ferese-wm/ferese/wiki/Configuration-Status).
+- [Startup, locking and logout](https://github.com/ferese-wm/ferese/wiki/Configuration-Startup-And-Locking).
+- [Idle inhibition](https://github.com/ferese-wm/ferese/wiki/Configuration-Idle-Inhibition).
+- [Session protocols](https://github.com/ferese-wm/ferese/wiki/Configuration-Session-Protocols).
+- [Xwayland](https://github.com/ferese-wm/ferese/wiki/Configuration-Xwayland).
 
 ## Development
 

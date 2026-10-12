@@ -2,4 +2,4 @@
 
 See the current guides:
 
-- [Window rules](https://github.com/ferese-wm/ferese/wiki/Configuration#window-rules)
+- [Window rules](https://github.com/ferese-wm/ferese/wiki/Configuration-Window-Rules)

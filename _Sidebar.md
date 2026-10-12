@@ -14,17 +14,22 @@
 
 ## Configuration
 
-- [Configuration](https://github.com/ferese-wm/ferese/wiki/Configuration)
-- [Layout](https://github.com/ferese-wm/ferese/wiki/Configuration#layout)
-- [Animations](https://github.com/ferese-wm/ferese/wiki/Configuration#animations)
-- [Appearance](https://github.com/ferese-wm/ferese/wiki/Configuration#appearance)
-- [Workspaces](https://github.com/ferese-wm/ferese/wiki/Configuration#workspaces)
-- [Input](https://github.com/ferese-wm/ferese/wiki/Configuration#input)
-- [Commands and bindings](https://github.com/ferese-wm/ferese/wiki/Configuration#commands-and-bindings)
-- [Window rules](https://github.com/ferese-wm/ferese/wiki/Configuration#window-rules)
-- [Displays](https://github.com/ferese-wm/ferese/wiki/Configuration#displays)
-- [Panel configuration](https://github.com/ferese-wm/ferese/wiki/Panel-Configuration)
-- [Idle inhibition](https://github.com/ferese-wm/ferese/wiki/Configuration#idle-inhibition)
+- [Introduction](https://github.com/ferese-wm/ferese/wiki/Configuration)
+- [Layout](https://github.com/ferese-wm/ferese/wiki/Configuration-Layout)
+- [Animations](https://github.com/ferese-wm/ferese/wiki/Configuration-Animations)
+- [Appearance](https://github.com/ferese-wm/ferese/wiki/Configuration-Appearance)
+- [Workspaces](https://github.com/ferese-wm/ferese/wiki/Configuration-Workspaces)
+- [Input](https://github.com/ferese-wm/ferese/wiki/Configuration-Input)
+- [Commands and bindings](https://github.com/ferese-wm/ferese/wiki/Configuration-Bindings)
+- [Window rules](https://github.com/ferese-wm/ferese/wiki/Configuration-Window-Rules)
+- [Outputs](https://github.com/ferese-wm/ferese/wiki/Configuration-Outputs)
+- [Panels](https://github.com/ferese-wm/ferese/wiki/Configuration-Panel)
+- [Panel options and examples](https://github.com/ferese-wm/ferese/wiki/Panel-Configuration)
+- [Status controls](https://github.com/ferese-wm/ferese/wiki/Configuration-Status)
+- [Startup, locking and logout](https://github.com/ferese-wm/ferese/wiki/Configuration-Startup-And-Locking)
+- [Idle inhibition](https://github.com/ferese-wm/ferese/wiki/Configuration-Idle-Inhibition)
+- [Session protocols](https://github.com/ferese-wm/ferese/wiki/Configuration-Session-Protocols)
+- [Xwayland](https://github.com/ferese-wm/ferese/wiki/Configuration-Xwayland)
 
 ## Development
 

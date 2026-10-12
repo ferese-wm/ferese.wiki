@@ -3,7 +3,7 @@
 `Super` is usually the Windows key. These are the built-in defaults. Open
 **Settings → Keyboard & mouse → Shortcuts** to change bindings and gestures or disable the login
 guide. Your saved bindings can override these defaults.
-The [example config](https://github.com/ferese-wm/ferese/blob/02f8a252f3d29ed2b454093458431231b6b9f4c2/packaging/config.kdl) adds the app, media and arrow-key
+The [example config](https://github.com/ferese-wm/ferese/blob/e09c1c745bc36bc3ebb31e60ce6b60fcc66274cc/packaging/config.kdl) adds the app, media and arrow-key
 shortcuts listed below.
 
 ## Move and resize with the mouse
@@ -101,7 +101,7 @@ Keep before the confirmation timeout or Revert to restore the last confirmed
 configuration. Bind `toggle-display-mode` if your keyboard uses another key.
 
 In Satty, Enter saves the edited screenshot and copies it to the clipboard;
-Escape discards it. See [Configuration](https://github.com/ferese-wm/ferese/wiki/Configuration#commands-and-bindings)
+Escape discards it. See [Configuration](https://github.com/ferese-wm/ferese/wiki/Configuration-Bindings#commands-and-bindings)
 for dependencies and custom screenshot commands.
 
 ## Touchpad gestures
@@ -133,7 +133,7 @@ Virtual-terminal switching is unavailable in nested previews.
 
 ## Example-config shortcuts
 
-The [example config](https://github.com/ferese-wm/ferese/blob/02f8a252f3d29ed2b454093458431231b6b9f4c2/packaging/config.kdl) adds these to the built-in defaults.
+The [example config](https://github.com/ferese-wm/ferese/blob/e09c1c745bc36bc3ebb31e60ce6b60fcc66274cc/packaging/config.kdl) adds these to the built-in defaults.
 App and hardware controls require their configured programs to be installed.
 
 | Shortcut | Action |
@@ -167,5 +167,5 @@ These are examples, not defaults. To disable a built-in binding:
 binding "Super+Q" disabled=#true
 ```
 
-See [Commands and bindings](https://github.com/ferese-wm/ferese/wiki/Configuration#commands-and-bindings) for action
+See [Commands and bindings](https://github.com/ferese-wm/ferese/wiki/Configuration-Bindings#commands-and-bindings) for action
 names, arguments, and physical-key matching.

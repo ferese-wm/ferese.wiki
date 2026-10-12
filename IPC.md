@@ -2,7 +2,7 @@
 
 `feresectl keybindings` lists the active binding mode's shortcuts. Outside a
 mode it lists the configured default shortcuts. Escape is always available to
-leave a mode; see [Binding modes](https://github.com/ferese-wm/ferese/wiki/Configuration#binding-modes).
+leave a mode; see [Binding modes](https://github.com/ferese-wm/ferese/wiki/Configuration-Bindings#binding-modes).
 
 `feresectl` controls a running Ferese session. Run `feresectl --help` for commands
 and `feresectl COMMAND --help` for arguments.
