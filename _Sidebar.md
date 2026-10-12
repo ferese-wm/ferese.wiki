@@ -7,6 +7,7 @@
 - [Screenshots](https://github.com/ferese-wm/ferese/wiki/Screenshots)
 - [Live Activities](https://github.com/ferese-wm/ferese/wiki/Live-Activities)
 - [Shortcuts and gestures](https://github.com/ferese-wm/ferese/wiki/Shortcuts-and-Gestures)
+- [Tabbed windows](https://github.com/ferese-wm/ferese/wiki/Tabbed-Windows)
 - [Lock screen](https://github.com/ferese-wm/ferese/wiki/Lock-Screen)
 - [Screen sharing and recording](https://github.com/ferese-wm/ferese/wiki/Screen-Sharing-and-Recording)
 - [Desktop portals](https://github.com/ferese-wm/ferese/wiki/Desktop-Portals)

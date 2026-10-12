@@ -7,6 +7,7 @@
 - [Screenshots](https://github.com/ferese-wm/ferese/wiki/Screenshots): see the themes, overview and shell controls.
 - [Live Activities](https://github.com/ferese-wm/ferese/wiki/Live-Activities): show running commands in the panel, configure detection and troubleshoot missing tasks.
 - [Shortcuts and gestures](https://github.com/ferese-wm/ferese/wiki/Shortcuts-and-Gestures): keyboard navigation, moving and resizing with Super-drag, and window grouping.
+- [Tabbed windows](https://github.com/ferese-wm/ferese/wiki/Tabbed-Windows): group windows, select tabs and switch scrolling columns between tabs and rows.
 - [Lock screen](https://github.com/ferese-wm/ferese/wiki/Lock-Screen): change its appearance, set up automatic locking and configure display sleep.
 - [Screen sharing and recording](https://github.com/ferese-wm/ferese/wiki/Screen-Sharing-and-Recording): choose a source and stop sharing.
 - [Desktop portals](https://github.com/ferese-wm/ferese/wiki/Desktop-Portals): services available to applications.
