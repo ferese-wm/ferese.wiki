@@ -1,13 +1,13 @@
 # Configuration
 
 Edit `~/.config/ferese/config.kdl` (or `$XDG_CONFIG_HOME/ferese/config.kdl`),
-or open **Control Center → Settings**. Start with the [example](https://github.com/ferese-wm/ferese/blob/e09c1c745bc36bc3ebb31e60ce6b60fcc66274cc/packaging/config.kdl),
+or open **Control Center → Settings**. Start with the [example](https://github.com/ferese-wm/ferese/blob/5ddb786b3e541041a04ef9fed92bf87c213f88fd/packaging/config.kdl),
 which includes app and media shortcuts, appearance and optional startup
 and display settings. Its browser/editor shortcuts need Firefox/Zed; brightness
 keys need `brightnessctl` and audio keys need `wpctl`.
 This reference covers layouts, appearance, input, and desktop behavior.
 See [Desktop portals](https://github.com/ferese-wm/ferese/wiki/Desktop-Portals) for application integration options.
-The [Live Activities guide](https://github.com/ferese-wm/ferese/wiki/Live-Activities#configure-activities) covers task
+The [Activities configuration](https://github.com/ferese-wm/ferese/wiki/Configuration-Activities) covers task
 visibility, shell detection, command rules and notification bridging.
 
 ## KDL syntax

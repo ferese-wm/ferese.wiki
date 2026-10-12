@@ -25,6 +25,7 @@
 - [Outputs](https://github.com/ferese-wm/ferese/wiki/Configuration-Outputs).
 - [Panels](https://github.com/ferese-wm/ferese/wiki/Configuration-Panel).
 - [Panel options and examples](https://github.com/ferese-wm/ferese/wiki/Panel-Configuration).
+- [Activities](https://github.com/ferese-wm/ferese/wiki/Configuration-Activities).
 - [Status controls](https://github.com/ferese-wm/ferese/wiki/Configuration-Status).
 - [Startup, locking and logout](https://github.com/ferese-wm/ferese/wiki/Configuration-Startup-And-Locking).
 - [Idle inhibition](https://github.com/ferese-wm/ferese/wiki/Configuration-Idle-Inhibition).
