@@ -3,7 +3,7 @@
 `Super` is usually the Windows key. These are the built-in defaults. Open
 **Settings → Keyboard & mouse → Shortcuts** to change bindings and gestures or disable the login
 guide. Your saved bindings can override these defaults.
-The [example config](https://github.com/ferese-wm/ferese/blob/5ddb786b3e541041a04ef9fed92bf87c213f88fd/packaging/config.kdl) adds the app, media and arrow-key
+The [example config](https://github.com/ferese-wm/ferese/blob/039fde1e5a5d64b856d75d186ab274594559fdc7/packaging/config.kdl) adds the app, media and arrow-key
 shortcuts listed below.
 
 ## Move and resize with the mouse
@@ -133,7 +133,7 @@ Virtual-terminal switching is unavailable in nested previews.
 
 ## Example-config shortcuts
 
-The [example config](https://github.com/ferese-wm/ferese/blob/5ddb786b3e541041a04ef9fed92bf87c213f88fd/packaging/config.kdl) adds these to the built-in defaults.
+The [example config](https://github.com/ferese-wm/ferese/blob/039fde1e5a5d64b856d75d186ab274594559fdc7/packaging/config.kdl) adds these to the built-in defaults.
 App and hardware controls require their configured programs to be installed.
 
 | Shortcut | Action |

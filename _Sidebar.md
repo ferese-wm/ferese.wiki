@@ -36,6 +36,7 @@
 
 - [Packages and releases](https://github.com/ferese-wm/ferese/wiki/Packages-and-Releases)
 - [Development](https://github.com/ferese-wm/ferese/wiki/Development)
+- [Publishing activities](https://github.com/ferese-wm/ferese/wiki/Development-Activities)
 - [Animation model](https://github.com/ferese-wm/ferese/wiki/Animation-Model)
 - [Desktop reconciliation](https://github.com/ferese-wm/ferese/wiki/Desktop-Reconciliation)
 - [Output management tests](https://github.com/ferese-wm/ferese/wiki/Output-Management-Testing)

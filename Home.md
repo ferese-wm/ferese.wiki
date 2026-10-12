@@ -36,6 +36,7 @@
 
 - [Packages and releases](https://github.com/ferese-wm/ferese/wiki/Packages-and-Releases): build Fedora and Arch packages and publish a tagged release.
 - [Development](https://github.com/ferese-wm/ferese/wiki/Development): build Ferese, run tests and check portal contracts.
+- [Publishing activities](https://github.com/ferese-wm/ferese/wiki/Development-Activities): IPC schema, ownership, limits and templates.
 - [Animation model](https://github.com/ferese-wm/ferese/wiki/Animation-Model): geometry, spring motion, gestures and prediction.
 - [Desktop reconciliation](https://github.com/ferese-wm/ferese/wiki/Desktop-Reconciliation): topology publication and presentation ownership.
 - [Output management tests](https://github.com/ferese-wm/ferese/wiki/Output-Management-Testing): profiles, hotplug and DRM failures.
