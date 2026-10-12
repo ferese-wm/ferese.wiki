@@ -112,7 +112,3 @@ or creating a tag. Fedora and Arch jobs run the workspace tests under a private
 D-Bus session and validate the installed desktop files. They do not test real
 DRM hardware; check login, locking, authentication, screen sharing and recording
 on each distribution before announcing a release.
-
----
-
-This page is published from [docs/packaging.md](https://github.com/ferese-wm/ferese/blob/16ae93711cac99861bac28b519daa56738067f08/docs/packaging.md). Submit documentation changes to the main repository.

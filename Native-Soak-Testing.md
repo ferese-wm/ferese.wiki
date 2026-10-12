@@ -64,7 +64,3 @@ requires the compositor to remain alive, IPC queries to succeed, and RSS, file
 descriptor, and thread growth to stay within the declared budgets. Tighten the
 defaults for release hardware when its normal cache behavior is known. Preserve
 the soak log and the `ferese::render` summaries with the release artifacts.
-
----
-
-This page is published from [docs/native-soak-testing.md](https://github.com/ferese-wm/ferese/blob/16ae93711cac99861bac28b519daa56738067f08/docs/native-soak-testing.md). Submit documentation changes to the main repository.

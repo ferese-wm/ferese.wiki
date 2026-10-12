@@ -69,7 +69,3 @@ and dependency unit tests run without EGL in the ordinary workspace test suite.
 Viewport dependencies retain at most 32 relative target recipes; a longer burst
 falls back to a conservative linked wait until commit, deadline, or an absolute
 retarget. Existing resize snapshots and their handoff lifetime are reused.
-
----
-
-This page is published from [docs/nested-resize-testing.md](https://github.com/ferese-wm/ferese/blob/16ae93711cac99861bac28b519daa56738067f08/docs/nested-resize-testing.md). Submit documentation changes to the main repository.

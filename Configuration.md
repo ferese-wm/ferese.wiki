@@ -1,7 +1,7 @@
 # Configuration
 
 Edit `~/.config/ferese/config.kdl` (or `$XDG_CONFIG_HOME/ferese/config.kdl`),
-or open **Control Center → Settings**. Start with the [example](https://github.com/ferese-wm/ferese/blob/16ae93711cac99861bac28b519daa56738067f08/packaging/config.kdl),
+or open **Control Center → Settings**. Start with the [example](https://github.com/ferese-wm/ferese/blob/02f8a252f3d29ed2b454093458431231b6b9f4c2/packaging/config.kdl),
 which includes app and media shortcuts, appearance and optional startup
 and display settings. Its browser/editor shortcuts need Firefox/Zed; brightness
 keys need `brightnessctl` and audio keys need `wpctl`.
@@ -1182,7 +1182,3 @@ stale or unrelated notification cannot be mistaken for readiness.
 Power actions use a centered confirmation. **Super+Shift+E** and
 `feresectl request-logout` ask to log out. `feresectl exit` ends the session
 immediately.
-
----
-
-This page is published from [docs/configuration.md](https://github.com/ferese-wm/ferese/blob/16ae93711cac99861bac28b519daa56738067f08/docs/configuration.md). Submit documentation changes to the main repository.

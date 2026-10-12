@@ -62,7 +62,3 @@ the wrong dialog or no source appears, check those overrides and confirm that
 
 For capture issues, see [screen-sharing troubleshooting](https://github.com/ferese-wm/ferese/wiki/Screen-Sharing-and-Recording#troubleshooting).
 For backend contracts and integration checks, see [Development](https://github.com/ferese-wm/ferese/wiki/Development#portal-checks).
-
----
-
-This page is published from [docs/portals.md](https://github.com/ferese-wm/ferese/blob/16ae93711cac99861bac28b519daa56738067f08/docs/portals.md). Submit documentation changes to the main repository.

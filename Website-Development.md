@@ -21,8 +21,6 @@ after changing the site sources.
 - `scripts/build-site.py`: copies homepage assets and writes handbook redirects.
 - `scripts/build-wiki.py`: validates and generates wiki pages.
 
-See [Wiki publishing](https://github.com/ferese-wm/ferese/wiki/Wiki-Publishing) for the documentation workflow.
-
 ## GitHub Pages
 
 Choose **Settings → Pages → Source → GitHub Actions** to enable publishing, then
@@ -63,7 +61,3 @@ the current wallpaper preview.
 Screenshots live in `docs/images/screenshots` and are shared by the README and
 website. Full captures retain their original 2880×1800 resolution, while the
 homepage uses smaller WebP versions for narrower screens.
-
----
-
-This page is published from [site/README.md](https://github.com/ferese-wm/ferese/blob/16ae93711cac99861bac28b519daa56738067f08/site/README.md). Submit documentation changes to the main repository.

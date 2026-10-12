@@ -12,7 +12,7 @@ Settings and `~/.config/ferese/config.kdl` edit the same configuration, so you c
 
 Ferese can coordinate the surfaces it draws and the transitions it manages; it does not control every animation an application draws inside its own window.
 
-[![Ferese Appearance settings with six paired light and dark themes.](https://github.com/ferese-wm/ferese/raw/16ae93711cac99861bac28b519daa56738067f08/docs/images/screenshots/ferese-appearance.webp)](https://github.com/ferese-wm/ferese/raw/16ae93711cac99861bac28b519daa56738067f08/docs/images/screenshots/ferese-appearance.webp)
+[![Ferese Appearance settings with six paired light and dark themes.](https://github.com/ferese-wm/ferese/raw/02f8a252f3d29ed2b454093458431231b6b9f4c2/docs/images/screenshots/ferese-appearance.webp)](https://github.com/ferese-wm/ferese/raw/02f8a252f3d29ed2b454093458431231b6b9f4c2/docs/images/screenshots/ferese-appearance.webp)
 
 ## Different work needs different arrangements
 
@@ -22,7 +22,7 @@ Ferese supports both, with the layout selected per workspace. Floating windows a
 
 Even within scrolling, moving focus does not always need to move the desktop. Ferese’s minimal focus strategy leaves a fully visible column where it is and scrolls only far enough to reveal a hidden edge. Other strategies centre the focused column or arrange columns into viewport-sized pages.
 
-[![Ferese Overview with open windows and three workspace previews.](https://github.com/ferese-wm/ferese/raw/16ae93711cac99861bac28b519daa56738067f08/docs/images/screenshots/ferese-overview.webp)](https://github.com/ferese-wm/ferese/raw/16ae93711cac99861bac28b519daa56738067f08/docs/images/screenshots/ferese-overview.webp)
+[![Ferese Overview with open windows and three workspace previews.](https://github.com/ferese-wm/ferese/raw/02f8a252f3d29ed2b454093458431231b6b9f4c2/docs/images/screenshots/ferese-overview.webp)](https://github.com/ferese-wm/ferese/raw/02f8a252f3d29ed2b454093458431231b6b9f4c2/docs/images/screenshots/ferese-overview.webp)
 
 ## Movement that responds to what you do next
 
@@ -35,7 +35,3 @@ A window’s content, clipping and border need to follow the same presented boun
 ## Testing the whole interaction
 
 A shared theme does not resolve a late application buffer, and a correct spring equation does not make a missed frame arrive on time. Resize coordination, output timing and interrupted transitions still need testing and measurements on the hardware where the desktop runs.
-
----
-
-This page is published from [docs/why-ferese.md](https://github.com/ferese-wm/ferese/blob/16ae93711cac99861bac28b519daa56738067f08/docs/why-ferese.md). Submit documentation changes to the main repository.

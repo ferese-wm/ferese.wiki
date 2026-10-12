@@ -172,7 +172,3 @@ When there are no subscribers, event publication does not build desktop
 snapshots. With subscribers, it compares logical domain snapshots after each
 dispatch. Ordinary damage, cursor movement, and redraw code do not publish events
 directly.
-
----
-
-This page is published from [docs/ipc.md](https://github.com/ferese-wm/ferese/blob/16ae93711cac99861bac28b519daa56738067f08/docs/ipc.md). Submit documentation changes to the main repository.

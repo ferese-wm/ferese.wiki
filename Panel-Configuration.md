@@ -390,7 +390,3 @@ validate it without applying changes. The file accepts one `panel` block;
 unknown fields, duplicate IDs, unavailable styles and out-of-range dimensions
 are errors. See [Saving and validation](https://github.com/ferese-wm/ferese/wiki/Configuration#saving-and-validation)
 for how Settings and live reloads handle a failed validation.
-
----
-
-This page is published from [docs/panel-configuration.md](https://github.com/ferese-wm/ferese/blob/16ae93711cac99861bac28b519daa56738067f08/docs/panel-configuration.md). Submit documentation changes to the main repository.

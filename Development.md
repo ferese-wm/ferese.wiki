@@ -240,7 +240,3 @@ identities, windows remain reachable, and lock protection survives the recovery.
 The unit tests check retirement-result handling and pending-frame ownership;
 they cannot prove hardware recovery succeeds. The installer leaves fault
 injection disabled.
-
----
-
-This page is published from [docs/development.md](https://github.com/ferese-wm/ferese/blob/16ae93711cac99861bac28b519daa56738067f08/docs/development.md). Submit documentation changes to the main repository.

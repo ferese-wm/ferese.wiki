@@ -78,7 +78,3 @@ multi-factor prompts. Update expired credentials outside the locker.
 Developers should validate locking and readiness against
 [ext-session-lock-v1](https://wayland.app/protocols/ext-session-lock-v1).
 See [Development](https://github.com/ferese-wm/ferese/wiki/Development) for tests.
-
----
-
-This page is published from [docs/locking.md](https://github.com/ferese-wm/ferese/blob/16ae93711cac99861bac28b519daa56738067f08/docs/locking.md). Submit documentation changes to the main repository.

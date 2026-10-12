@@ -88,7 +88,3 @@ org.freedesktop.impl.portal.ScreenCast=ferese;
 `WAYLAND_DISPLAY` without starting a stream. Nested previews do not replace the
 host desktop's portal environment. See [Development](https://github.com/ferese-wm/ferese/wiki/Development#portal-checks)
 for isolated sharing tests.
-
----
-
-This page is published from [docs/screen-sharing.md](https://github.com/ferese-wm/ferese/blob/16ae93711cac99861bac28b519daa56738067f08/docs/screen-sharing.md). Submit documentation changes to the main repository.

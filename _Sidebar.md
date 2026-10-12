@@ -1,17 +1,10 @@
 [Home](https://github.com/ferese-wm/ferese/wiki)
 
+## Usage
 
-## Get started
-
-- [Getting started](https://github.com/ferese-wm/ferese/wiki/Getting-Started)
 - [Installation](https://github.com/ferese-wm/ferese/wiki/Installation)
-- [Configuration](https://github.com/ferese-wm/ferese/wiki/Configuration)
-- [Panel configuration](https://github.com/ferese-wm/ferese/wiki/Panel-Configuration)
 - [Why Ferese](https://github.com/ferese-wm/ferese/wiki/Why-Ferese)
 - [Screenshots](https://github.com/ferese-wm/ferese/wiki/Screenshots)
-
-## Use the desktop
-
 - [Live Activities](https://github.com/ferese-wm/ferese/wiki/Live-Activities)
 - [Shortcuts and gestures](https://github.com/ferese-wm/ferese/wiki/Shortcuts-and-Gestures)
 - [Lock screen](https://github.com/ferese-wm/ferese/wiki/Lock-Screen)
@@ -19,7 +12,21 @@
 - [Desktop portals](https://github.com/ferese-wm/ferese/wiki/Desktop-Portals)
 - [feresectl and IPC events](https://github.com/ferese-wm/ferese/wiki/IPC)
 
-## Develop Ferese
+## Configuration
+
+- [Configuration](https://github.com/ferese-wm/ferese/wiki/Configuration)
+- [Layout](https://github.com/ferese-wm/ferese/wiki/Configuration#layout)
+- [Animations](https://github.com/ferese-wm/ferese/wiki/Configuration#animations)
+- [Appearance](https://github.com/ferese-wm/ferese/wiki/Configuration#appearance)
+- [Workspaces](https://github.com/ferese-wm/ferese/wiki/Configuration#workspaces)
+- [Input](https://github.com/ferese-wm/ferese/wiki/Configuration#input)
+- [Commands and bindings](https://github.com/ferese-wm/ferese/wiki/Configuration#commands-and-bindings)
+- [Window rules](https://github.com/ferese-wm/ferese/wiki/Configuration#window-rules)
+- [Displays](https://github.com/ferese-wm/ferese/wiki/Configuration#displays)
+- [Panel configuration](https://github.com/ferese-wm/ferese/wiki/Panel-Configuration)
+- [Idle inhibition](https://github.com/ferese-wm/ferese/wiki/Configuration#idle-inhibition)
+
+## Development
 
 - [Packages and releases](https://github.com/ferese-wm/ferese/wiki/Packages-and-Releases)
 - [Development](https://github.com/ferese-wm/ferese/wiki/Development)
@@ -30,4 +37,3 @@
 - [Client soak testing](https://github.com/ferese-wm/ferese/wiki/Native-Soak-Testing)
 - [Website development](https://github.com/ferese-wm/ferese/wiki/Website-Development)
 - [Theme components](https://github.com/ferese-wm/ferese/wiki/Theme-Components)
-- [Wiki publishing](https://github.com/ferese-wm/ferese/wiki/Wiki-Publishing)

@@ -1,15 +1,10 @@
 # Documentation
 
-## Get started
+## Usage
 
-- [Getting started](https://github.com/ferese-wm/ferese/wiki/Getting-Started): a desktop introduction and common controls.
 - [Installation](https://github.com/ferese-wm/ferese/wiki/Installation): install dependencies, log in, preview changes, update and recover a session.
-- [Configuration](https://github.com/ferese-wm/ferese/wiki/Configuration): configure layouts, input, shortcuts and displays in KDL.
-- [Panel configuration](https://github.com/ferese-wm/ferese/wiki/Panel-Configuration): choose a panel style, arrange groups and items, and configure the Morph hub.
 - [Why Ferese](https://github.com/ferese-wm/ferese/wiki/Why-Ferese): window layouts and a shared theme for the desktop.
 - [Screenshots](https://github.com/ferese-wm/ferese/wiki/Screenshots): see the themes, overview and shell controls.
-
-## Use the desktop
 
 - [Live Activities](https://github.com/ferese-wm/ferese/wiki/Live-Activities): show running commands in the panel, configure detection and troubleshoot missing tasks.
 - [Shortcuts and gestures](https://github.com/ferese-wm/ferese/wiki/Shortcuts-and-Gestures): keyboard navigation, moving and resizing with Super-drag, and window grouping.
@@ -18,7 +13,21 @@
 - [Desktop portals](https://github.com/ferese-wm/ferese/wiki/Desktop-Portals): services available to applications.
 - [feresectl and IPC events](https://github.com/ferese-wm/ferese/wiki/IPC): query the desktop, target a session and follow changes.
 
-## Develop Ferese
+## Configuration
+
+- [Configuration](https://github.com/ferese-wm/ferese/wiki/Configuration): KDL syntax, loading and validation.
+- [Layout](https://github.com/ferese-wm/ferese/wiki/Configuration#layout): scrolling columns and tree tiling.
+- [Animations](https://github.com/ferese-wm/ferese/wiki/Configuration#animations): speed, reduced motion and spring settings.
+- [Appearance](https://github.com/ferese-wm/ferese/wiki/Configuration#appearance): themes, wallpaper and window focus effects.
+- [Workspaces](https://github.com/ferese-wm/ferese/wiki/Configuration#workspaces).
+- [Input](https://github.com/ferese-wm/ferese/wiki/Configuration#input).
+- [Commands and bindings](https://github.com/ferese-wm/ferese/wiki/Configuration#commands-and-bindings), including named binding modes.
+- [Window rules](https://github.com/ferese-wm/ferese/wiki/Configuration#window-rules).
+- [Displays](https://github.com/ferese-wm/ferese/wiki/Configuration#displays).
+- [Panel configuration](https://github.com/ferese-wm/ferese/wiki/Panel-Configuration): panel styles, groups, items and Morph.
+- [Idle inhibition](https://github.com/ferese-wm/ferese/wiki/Configuration#idle-inhibition).
+
+## Development
 
 - [Packages and releases](https://github.com/ferese-wm/ferese/wiki/Packages-and-Releases): build Fedora and Arch packages and publish a tagged release.
 - [Development](https://github.com/ferese-wm/ferese/wiki/Development): build Ferese, run tests and check portal contracts.
@@ -29,8 +38,5 @@
 - [Client soak testing](https://github.com/ferese-wm/ferese/wiki/Native-Soak-Testing).
 - [Website development](https://github.com/ferese-wm/ferese/wiki/Website-Development).
 - [Theme components](https://github.com/ferese-wm/ferese/wiki/Theme-Components): shared native UI styles.
-- [Wiki publishing](https://github.com/ferese-wm/ferese/wiki/Wiki-Publishing): updating guides and publishing them from main.
 
----
-
-This page is published from [docs/README.md](https://github.com/ferese-wm/ferese/blob/16ae93711cac99861bac28b519daa56738067f08/docs/README.md). Submit documentation changes to the main repository.
+Edit the guide sources in the [main repository](https://github.com/ferese-wm/ferese/tree/main/docs).

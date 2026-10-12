@@ -30,7 +30,3 @@ let label = ferese_theme::text("Appearance", font);
 
 Backdrop blur and material rendering happen in the compositor. This crate does
 not reproduce those effects on the client.
-
----
-
-This page is published from [crates/ferese-theme/README.md](https://github.com/ferese-wm/ferese/blob/16ae93711cac99861bac28b519daa56738067f08/crates/ferese-theme/README.md). Submit documentation changes to the main repository.

@@ -430,7 +430,3 @@ service override pointing to `~/.local/libexec/ferese`, so new sessions use the
 installed release. Custom overrides are preserved and reported before building.
 See [Screen sharing](https://github.com/ferese-wm/ferese/wiki/Screen-Sharing-and-Recording) for consent, PipeWire setup, supported sources
 and recording limits.
-
----
-
-This page is published from [docs/installation.md](https://github.com/ferese-wm/ferese/blob/16ae93711cac99861bac28b519daa56738067f08/docs/installation.md). Submit documentation changes to the main repository.

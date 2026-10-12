@@ -151,7 +151,3 @@ geometry directly with Smithay's Space geometry.
 Physical KMS commits, cross-GPU recovery and resume still require the native
 checks in [output-management-testing.md](https://github.com/ferese-wm/ferese/wiki/Output-Management-Testing). Pure and
 private-protocol tests do not validate a DRM driver's behavior.
-
----
-
-This page is published from [docs/desktop-reconciliation.md](https://github.com/ferese-wm/ferese/blob/16ae93711cac99861bac28b519daa56738067f08/docs/desktop-reconciliation.md). Submit documentation changes to the main repository.

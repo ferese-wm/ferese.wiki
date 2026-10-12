@@ -404,7 +404,3 @@ recording/battery reuse the shell's existing protected state and watchers.
 The optional notification bridge uses existing notification state, ranks below
 all other ordinary sources, and respects DND and popup privacy. When enabled, a
 notice becomes an activity rather than a duplicate toast. It is off by default.
-
----
-
-This page is published from [docs/activities.md](https://github.com/ferese-wm/ferese/blob/16ae93711cac99861bac28b519daa56738067f08/docs/activities.md). Submit documentation changes to the main repository.

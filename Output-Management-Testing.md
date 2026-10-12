@@ -84,7 +84,3 @@ Lock and session ownership checks:
   `handle-lid-switch` inhibitor. Returning to Ferese should reacquire it.
 - Replace a monitor on the same connector. `feresectl outputs` must report the
   replacement identity, rather than the previous monitor's identity.
-
----
-
-This page is published from [docs/output-management-testing.md](https://github.com/ferese-wm/ferese/blob/16ae93711cac99861bac28b519daa56738067f08/docs/output-management-testing.md). Submit documentation changes to the main repository.
