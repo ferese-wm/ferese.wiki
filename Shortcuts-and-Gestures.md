@@ -3,8 +3,20 @@
 `Super` is usually the Windows key. These are the built-in defaults. Open
 **Settings → Keyboard & mouse → Shortcuts** to change bindings and gestures or disable the login
 guide. Your saved bindings can override these defaults.
-The [example config](https://github.com/ferese-wm/ferese/blob/2a400b26d0687232d37aa2025e4180c32c14bc47/packaging/config.kdl) adds the app, media and arrow-key
+The [example config](https://github.com/ferese-wm/ferese/blob/d8bdb68b2af7ec020567ce1ba58f940f2dd8277a/packaging/config.kdl) adds the app, media and arrow-key
 shortcuts listed below.
+
+## Launcher
+
+**Super + Space** opens the launcher. Type to search, press **Tab** to accept
+completion, or **Enter** to open the selected match. **Down** shows alternatives.
+The **Apps**, **Files** and **Windows** tiles browse each source separately.
+
+**Escape** clears the query, returns from a browse view, then closes the launcher,
+one step per press. In Windows, **Alt + Enter** moves the selected window to the
+current workspace. Power off, restart and logout also require **Alt + Enter**.
+
+Run `feresectl launcher toggle` to open or close it from a script.
 
 ## Move and resize with the mouse
 
@@ -142,7 +154,7 @@ Virtual-terminal switching is unavailable in nested previews.
 
 ## Example-config shortcuts
 
-The [example config](https://github.com/ferese-wm/ferese/blob/2a400b26d0687232d37aa2025e4180c32c14bc47/packaging/config.kdl) adds these to the built-in defaults.
+The [example config](https://github.com/ferese-wm/ferese/blob/d8bdb68b2af7ec020567ce1ba58f940f2dd8277a/packaging/config.kdl) adds these to the built-in defaults.
 App and hardware controls require their configured programs to be installed.
 
 | Shortcut | Action |

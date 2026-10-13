@@ -1,7 +1,7 @@
 # Configuration
 
 Edit `~/.config/ferese/config.kdl` (or `$XDG_CONFIG_HOME/ferese/config.kdl`),
-or open **Control Center → Settings**. Start with the [example](https://github.com/ferese-wm/ferese/blob/2a400b26d0687232d37aa2025e4180c32c14bc47/packaging/config.kdl),
+or open **Control Center → Settings**. Start with the [example](https://github.com/ferese-wm/ferese/blob/d8bdb68b2af7ec020567ce1ba58f940f2dd8277a/packaging/config.kdl),
 which includes app and media shortcuts, appearance and optional startup
 and display settings. Its browser/editor shortcuts need Firefox/Zed; brightness
 keys need `brightnessctl` and audio keys need `wpctl`.
