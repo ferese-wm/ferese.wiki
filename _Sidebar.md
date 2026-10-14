@@ -41,6 +41,7 @@
 - [Animation model](https://github.com/ferese-wm/ferese/wiki/Animation-Model)
 - [Desktop reconciliation](https://github.com/ferese-wm/ferese/wiki/Desktop-Reconciliation)
 - [Rendering diagnostics](https://github.com/ferese-wm/ferese/wiki/Rendering-Performance)
+- [DMA-BUF feedback](https://github.com/ferese-wm/ferese/wiki/Dmabuf-Feedback)
 - [Output management tests](https://github.com/ferese-wm/ferese/wiki/Output-Management-Testing)
 - [Nested resize checks](https://github.com/ferese-wm/ferese/wiki/Nested-Resize-Testing)
 - [Client soak testing](https://github.com/ferese-wm/ferese/wiki/Native-Soak-Testing)

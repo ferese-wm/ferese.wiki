@@ -30,6 +30,7 @@ host. Hardware checks remain separate.
 - [Live Activities checks](#live-activities-checks): core, CLI, shell hooks, installer setup and native rendering.
 - [Desktop reconciliation](https://github.com/ferese-wm/ferese/wiki/Desktop-Reconciliation): topology publication, hardware failure and presentation ownership.
 - [Rendering diagnostics](https://github.com/ferese-wm/ferese/wiki/Rendering-Performance): per-output outcomes and repeatable hardware baselines.
+- [DMA-BUF feedback](https://github.com/ferese-wm/ferese/wiki/Dmabuf-Feedback): conservative allocation hints, fallback and hardware validation.
 - [Output management tests](https://github.com/ferese-wm/ferese/wiki/Output-Management-Testing): profiles, hotplug, mirroring, lid handling and failed DRM commits.
 - [Nested resize checks](https://github.com/ferese-wm/ferese/wiki/Nested-Resize-Testing): wallpaper and bar responsiveness.
 - [Client soak testing](https://github.com/ferese-wm/ferese/wiki/Native-Soak-Testing): repeated client lifecycle and resource growth.
