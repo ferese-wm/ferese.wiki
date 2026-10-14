@@ -81,8 +81,8 @@ Countdown wire timestamps are ignored and replaced with host sample time.
 
 The version-1 activity schema is carried inside the existing versioned,
 length-prefixed JSON `activity-publish` command. `activity-get` and long-poll
-`activity-watch` provide snapshots. See [`ferese_ipc::activities`](https://github.com/ferese-wm/ferese/blob/f228a08ff923073833ca44179ff08d725e93062c/crates/ferese-ipc/src/activities.rs)
-and [`ferese_activities::Data`](https://github.com/ferese-wm/ferese/blob/f228a08ff923073833ca44179ff08d725e93062c/crates/ferese-activities/src/lib.rs); there is no
+`activity-watch` provide snapshots. See [`ferese_ipc::activities`](https://github.com/ferese-wm/ferese/blob/cc38436bce8def617f1f2bb3e77626a3b751768e/crates/ferese-ipc/src/activities.rs)
+and [`ferese_activities::Data`](https://github.com/ferese-wm/ferese/blob/cc38436bce8def617f1f2bb3e77626a3b751768e/crates/ferese-activities/src/lib.rs); there is no
 second socket or JSON-lines protocol.
 
 Extensions publish typed Progress, Timer, Media, or List data. The bar controls

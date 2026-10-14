@@ -48,7 +48,6 @@ and [guides at that tag](https://github.com/ferese-wm/ferese/tree/v0.1.0-beta/do
 - [Rendering diagnostics](https://github.com/ferese-wm/ferese/wiki/Rendering-Performance): outcome counters, capture cost and repeatable hardware baselines.
 - [DMA-BUF feedback](https://github.com/ferese-wm/ferese/wiki/Dmabuf-Feedback): conservative allocation hints, fallback and hardware validation.
 - [Output management tests](https://github.com/ferese-wm/ferese/wiki/Output-Management-Testing): profiles, hotplug and DRM failures.
-- [Nested resize checks](https://github.com/ferese-wm/ferese/wiki/Nested-Resize-Testing).
 - [Client soak testing](https://github.com/ferese-wm/ferese/wiki/Native-Soak-Testing).
 - [Website development](https://github.com/ferese-wm/ferese/wiki/Website-Development).
 - [Theme components](https://github.com/ferese-wm/ferese/wiki/Theme-Components): shared native UI styles.

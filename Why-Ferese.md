@@ -12,7 +12,7 @@ Settings and `~/.config/ferese/config.kdl` edit the same configuration, so you c
 
 Ferese can coordinate the surfaces it draws and the transitions it manages; it does not control every animation an application draws inside its own window.
 
-[![Ferese Appearance settings with six paired light and dark themes.](https://github.com/ferese-wm/ferese/raw/f228a08ff923073833ca44179ff08d725e93062c/docs/images/screenshots/ferese-appearance.webp)](https://github.com/ferese-wm/ferese/raw/f228a08ff923073833ca44179ff08d725e93062c/docs/images/screenshots/ferese-appearance.webp)
+[![Ferese Appearance settings with six paired light and dark themes.](https://github.com/ferese-wm/ferese/raw/cc38436bce8def617f1f2bb3e77626a3b751768e/docs/images/screenshots/ferese-appearance.webp)](https://github.com/ferese-wm/ferese/raw/cc38436bce8def617f1f2bb3e77626a3b751768e/docs/images/screenshots/ferese-appearance.webp)
 
 ## Different work needs different arrangements
 
@@ -22,7 +22,7 @@ Ferese supports both, with the layout selected per workspace. Floating windows a
 
 Even within scrolling, moving focus does not always need to move the desktop. Ferese’s minimal focus strategy leaves a fully visible column where it is and scrolls only far enough to reveal a hidden edge. Other strategies centre the focused column or arrange columns into viewport-sized pages.
 
-[![Ferese Overview with open windows and three workspace previews.](https://github.com/ferese-wm/ferese/raw/f228a08ff923073833ca44179ff08d725e93062c/docs/images/screenshots/ferese-overview.webp)](https://github.com/ferese-wm/ferese/raw/f228a08ff923073833ca44179ff08d725e93062c/docs/images/screenshots/ferese-overview.webp)
+[![Ferese Overview with open windows and three workspace previews.](https://github.com/ferese-wm/ferese/raw/cc38436bce8def617f1f2bb3e77626a3b751768e/docs/images/screenshots/ferese-overview.webp)](https://github.com/ferese-wm/ferese/raw/cc38436bce8def617f1f2bb3e77626a3b751768e/docs/images/screenshots/ferese-overview.webp)
 
 ## Movement that responds to what you do next
 
@@ -34,4 +34,4 @@ A window’s content, clipping and border need to follow the same presented boun
 
 ## Testing on hardware
 
-Resize coordination, output timing and interrupted transitions need testing and measurements on the hardware where the desktop runs. The [output management checks](https://github.com/ferese-wm/ferese/wiki/Output-Management-Testing) cover hotplug and display changes. Use the [nested resize checks](https://github.com/ferese-wm/ferese/wiki/Nested-Resize-Testing) for window resizing and the [client soak tests](https://github.com/ferese-wm/ferese/wiki/Native-Soak-Testing) for repeated window creation and cleanup.
+Resize coordination, output timing and interrupted transitions need testing and measurements on the hardware where the desktop runs. The [output management checks](https://github.com/ferese-wm/ferese/wiki/Output-Management-Testing) cover hotplug and display changes. Use the [client soak tests](https://github.com/ferese-wm/ferese/wiki/Native-Soak-Testing) for repeated window creation and cleanup.
