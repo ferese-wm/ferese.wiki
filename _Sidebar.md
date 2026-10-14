@@ -39,7 +39,6 @@
 - [Development](https://github.com/ferese-wm/ferese/wiki/Development)
 - [Publishing activities](https://github.com/ferese-wm/ferese/wiki/Development-Activities)
 - [Animation model](https://github.com/ferese-wm/ferese/wiki/Animation-Model)
-- [Desktop reconciliation](https://github.com/ferese-wm/ferese/wiki/Desktop-Reconciliation)
 - [Rendering diagnostics](https://github.com/ferese-wm/ferese/wiki/Rendering-Performance)
 - [Output management tests](https://github.com/ferese-wm/ferese/wiki/Output-Management-Testing)
 - [Client soak testing](https://github.com/ferese-wm/ferese/wiki/Native-Soak-Testing)

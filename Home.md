@@ -44,7 +44,6 @@ and [guides at that tag](https://github.com/ferese-wm/ferese/tree/v0.1.0-beta/do
 - [Development](https://github.com/ferese-wm/ferese/wiki/Development): build Ferese, run tests and check portal contracts.
 - [Publishing activities](https://github.com/ferese-wm/ferese/wiki/Development-Activities): IPC schema, ownership, limits and templates.
 - [Animation model](https://github.com/ferese-wm/ferese/wiki/Animation-Model): geometry, spring motion, gestures and prediction.
-- [Desktop reconciliation](https://github.com/ferese-wm/ferese/wiki/Desktop-Reconciliation): topology publication and presentation ownership.
 - [Rendering diagnostics](https://github.com/ferese-wm/ferese/wiki/Rendering-Performance): outcome counters, capture cost and repeatable hardware baselines.
 - [Output management tests](https://github.com/ferese-wm/ferese/wiki/Output-Management-Testing): profiles, hotplug and DRM failures.
 - [Client soak testing](https://github.com/ferese-wm/ferese/wiki/Native-Soak-Testing).
