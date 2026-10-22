@@ -1,5 +1,8 @@
 # Development
 
+Follow the [Rust style rules](https://github.com/ferese-wm/ferese/wiki/Development-Rust-Style) when changing workspace code.
+They cover module boundaries, API contracts, ownership and the checks enforced by CI.
+
 Install the [build dependencies](https://github.com/ferese-wm/ferese/wiki/Installation#requirements), then run:
 
 ```sh

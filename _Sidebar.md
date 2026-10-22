@@ -38,6 +38,7 @@
 - [Packages and releases](https://github.com/ferese-wm/ferese/wiki/Packages-and-Releases)
 - [Development](https://github.com/ferese-wm/ferese/wiki/Development)
 - [Publishing activities](https://github.com/ferese-wm/ferese/wiki/Development-Activities)
+- [Rust style](https://github.com/ferese-wm/ferese/wiki/Development-Rust-Style)
 - [Animation model](https://github.com/ferese-wm/ferese/wiki/Animation-Model)
 - [Rendering diagnostics](https://github.com/ferese-wm/ferese/wiki/Rendering-Performance)
 - [Output management tests](https://github.com/ferese-wm/ferese/wiki/Output-Management-Testing)
