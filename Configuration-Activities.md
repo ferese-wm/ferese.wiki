@@ -104,7 +104,7 @@ activities {
 ```
 
 These defaults apply to a new custom rule. Built-in rules have their own values,
-shown in the [source catalog](https://github.com/ferese-wm/ferese/blob/4f78cca71e5df9c130597dab01f77559602d08d5/crates/ferese-config/activities.kdl).
+shown in the [source catalog](https://github.com/ferese-wm/ferese/blob/835aadc3eb8f719d63e30290401a2ae6a14ccafe/crates/ferese-config/activities.kdl).
 
 | Key | Type / accepted values | Default for a custom rule |
 | --- | --- | --- |
