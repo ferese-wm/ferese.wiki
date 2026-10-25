@@ -40,7 +40,6 @@
 - [Publishing activities](https://github.com/ferese-wm/ferese/wiki/Development-Activities)
 - [Rust style](https://github.com/ferese-wm/ferese/wiki/Development-Rust-Style)
 - [Animation model](https://github.com/ferese-wm/ferese/wiki/Animation-Model)
-- [Rendering diagnostics](https://github.com/ferese-wm/ferese/wiki/Rendering-Performance)
 - [Output management tests](https://github.com/ferese-wm/ferese/wiki/Output-Management-Testing)
 - [Client soak testing](https://github.com/ferese-wm/ferese/wiki/Native-Soak-Testing)
 - [Website development](https://github.com/ferese-wm/ferese/wiki/Website-Development)
