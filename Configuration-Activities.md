@@ -1,7 +1,7 @@
 # Configure Activities
 
-Select Morph in **Settings → Panel & Shell** to find **Visible activities** and
-**Show activity count** in its appearance controls. These set the compact slots
+Select Morph in **Settings → Panel** to find **Visible activities** and
+**Show activity count** in its Behaviour section. These set the compact slots
 and `+n` badge; hiding the badge still lets you open the full list.
 
 Set sources, timing and command rules in the top-level `activities` block in
@@ -104,7 +104,7 @@ activities {
 ```
 
 These defaults apply to a new custom rule. Built-in rules have their own values,
-shown in the [source catalog](https://github.com/ferese-wm/ferese/blob/5bfeda18c1cae4b8df380950523087af5c8a603c/crates/ferese-config/activities.kdl).
+shown in the [source catalog](https://github.com/ferese-wm/ferese/blob/a3e9a81331feae308a3727fbf47c04782200a5e5/crates/ferese-config/activities.kdl).
 
 | Key | Type / accepted values | Default for a custom rule |
 | --- | --- | --- |
