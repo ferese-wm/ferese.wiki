@@ -12,7 +12,7 @@ Settings and `~/.config/ferese/config.kdl` edit the same configuration, so you c
 
 Ferese can coordinate the surfaces it draws and the transitions it manages; it does not control every animation an application draws inside its own window.
 
-[![Ferese Appearance settings with six paired light and dark themes.](https://github.com/ferese-wm/ferese/raw/7d71df29ec42ab10a62e4bc07f85c27ed3c7c4f1/docs/images/screenshots/ferese-appearance.webp)](https://github.com/ferese-wm/ferese/raw/7d71df29ec42ab10a62e4bc07f85c27ed3c7c4f1/docs/images/screenshots/ferese-appearance.webp)
+[![Ferese Appearance settings with six paired light and dark themes.](https://github.com/ferese-wm/ferese/raw/7f01dc307b6886cc7f22e1b878ddb3876e641f84/docs/images/screenshots/ferese-appearance.webp)](https://github.com/ferese-wm/ferese/raw/7f01dc307b6886cc7f22e1b878ddb3876e641f84/docs/images/screenshots/ferese-appearance.webp)
 
 ## Different work needs different arrangements
 
@@ -22,7 +22,7 @@ Ferese supports both, with the layout selected per workspace. Floating windows a
 
 Even within scrolling, moving focus does not always need to move the desktop. Ferese’s minimal focus strategy leaves a fully visible column where it is and scrolls only far enough to reveal a hidden edge. Other strategies centre the focused column or arrange columns into viewport-sized pages.
 
-[![Ferese Overview with open windows and three workspace previews.](https://github.com/ferese-wm/ferese/raw/7d71df29ec42ab10a62e4bc07f85c27ed3c7c4f1/docs/images/screenshots/ferese-overview.webp)](https://github.com/ferese-wm/ferese/raw/7d71df29ec42ab10a62e4bc07f85c27ed3c7c4f1/docs/images/screenshots/ferese-overview.webp)
+[![Ferese Overview with open windows and three workspace previews.](https://github.com/ferese-wm/ferese/raw/7f01dc307b6886cc7f22e1b878ddb3876e641f84/docs/images/screenshots/ferese-overview.webp)](https://github.com/ferese-wm/ferese/raw/7f01dc307b6886cc7f22e1b878ddb3876e641f84/docs/images/screenshots/ferese-overview.webp)
 
 ## Movement that responds to what you do next
 
