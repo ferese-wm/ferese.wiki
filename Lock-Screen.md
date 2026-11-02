@@ -40,6 +40,17 @@ autostart {
 Test password unlocking before enabling automatic locking. The installer provides
 `/etc/pam.d/ferese-lock` and preserves an existing administrator policy.
 
+Locking must complete before suspend or hibernation. Waking the computer does not
+start the locker automatically. With the configuration above, `swayidle` runs
+`ferese-lock` before sleep and waits for it to return after compositor confirmation.
+
+An already locked session stays locked when it wakes. Enabled HDMI and other
+external displays return to the lock screen, with an opaque black fallback while
+their lock surfaces are unavailable. Reconnecting a display does not unlock the
+session. With the default display policy, closing the lid keeps a usable external
+display enabled and turns off the laptop panel. A display profile can change this
+policy; a driver or connector recovery failure can leave a display dark.
+
 ## Inactivity and display sleep
 
 Locked displays dim after 30 seconds without input and sleep after 120 seconds.

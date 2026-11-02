@@ -147,6 +147,51 @@ clearing. The nested smoke test checks that secure locking is unavailable there;
 it cannot validate physical presentation. Before release, test native DRM lock entry
 from direct scanout, mirrored outputs, hotplug and suspend/resume on real displays.
 
+The real locker reconfiguration regression launches `ferese-lock --foreground`
+against a private compositor and sends resized and repeated configure events. It
+checks that the client keeps drawing without recreating its graphics surface.
+It requires the installed PAM policy and Mesa's software Vulkan driver; no password
+is entered and protected presentation is simulated inside the fixture:
+
+```sh
+cargo build --locked -p ferese-lock
+FERESE_TEST_LOCKER="$PWD/target/debug/ferese-lock" \
+VK_DRIVER_FILES=/usr/share/vulkan/icd.d/lvp_icd.x86_64.json \
+cargo test --locked -p ferese real_locker_survives_repeated_output_configures -- --ignored
+```
+
+Adjust the Vulkan driver path for the installed architecture. Set
+`FERESE_TEST_LOCKER` to an older executable to reproduce the former duplicate FIFO
+and graphics-surface crash. The test never connects to the host Wayland session.
+
+## Screen-share picker checks
+
+The picker layout tests cover constrained viewports, scrolling and source clicks,
+tab and search resizing, options navigation, and stale output-size replies:
+
+```sh
+cargo test --locked -p xdg-desktop-portal-ferese picker::source_picker::tests
+```
+
+The real-client regression launches the picker on a private compositor with
+synthetic sources. It checks logical dimensions and buffer density across
+fractional scales, constrains the dialog to a rotated output, and restores its
+width when returning to landscape:
+
+```sh
+cargo build --locked -p xdg-desktop-portal-ferese
+FERESE_TEST_PICKER="$PWD/target/debug/xdg-desktop-portal-ferese" \
+VK_DRIVER_FILES=/usr/share/vulkan/icd.d/lvp_icd.x86_64.json \
+cargo test --locked -p ferese real_picker_tracks_fractional_scale_and_stays_within_output -- --ignored --nocapture
+```
+
+Adjust the Vulkan driver path for the installed architecture. The test neither
+captures the host desktop nor starts a sharing stream. Set
+`FERESE_TEST_PICKER_PORTRAIT=1` to check startup directly on the rotated output.
+`FERESE_TEST_PICKER_PNG=/tmp/ferese-picker.png` exports the synthetic client's SHM
+buffer; it excludes the compositor backdrop and display processing, so it cannot
+establish the final on-screen contrast or sharpness.
+
 ## Resume listener checks
 
 ```sh
@@ -210,6 +255,83 @@ protection. Nested sessions do not validate DRM reacquisition.
 
 ## Performance measurements
 
+Build release binaries before measuring, and keep compilation and other profiling
+workloads out of the measurement interval. Record the source revision, binary
+hashes, output geometry, renderer, and workload with the results.
+
+Sample explicit process IDs without changing their state:
+
+```sh
+python3 scripts/profile-processes.py --pids COMPOSITOR_PID SHELL_PID \
+    --duration 60 --interval 1 --output /tmp/ferese-process-profile.jsonl
+```
+
+The flushed JSONL contains process and thread CPU, context switches, RSS/PSS,
+private memory, I/O, descriptor counts, and host load/build/pressure context. CPU
+uses one core as 100%; the measured interval, rather than the requested sampling
+interval, is the denominator. Missing or inaccessible counters remain null, and
+PID reuse invalidates the sample. Context switches are not a direct wakeup count.
+Add `--drm` to retain per-client driver memory and engine counters from DRM
+descriptor information. Duplicate descriptors are deduplicated by driver, device,
+and client identity. GPU memory remains separate from PSS because shared buffers
+can overlap; per-engine cycle fractions are not whole-device utilization.
+
+Run synthetic clients on a disposable nested compositor:
+
+```sh
+python3 scripts/profile-nested.py --binary target/release/ferese \
+    --ctl target/release/feresectl --output /tmp/ferese-nested-profile \
+    --duration 10 --clients 1,8,32 --cycles 30 --batch-cycles 5
+```
+
+The output directory must be new. It retains logs, binary hashes, output geometry,
+and stage samples. The client honors size configures. Stages cover settled window
+counts, new-SHM-buffer damage, workspace/overview/resize transitions, and client
+teardown. Batch cycles repeat the same peak window count followed by complete
+teardown to distinguish retained capacity from continued growth. The damage stage
+counts requested updates; it does not establish a presented frame rate or measure
+stable-buffer reuse. CPU intervals include endpoint sampling overhead; use the
+recorded CPU interval rather than the action-only elapsed time.
+
+Use a private headless host for repeatable input-free comparisons, or discard
+visible-session intervals containing host input or output changes. Headless and
+nested timings do not establish direct DRM scanout, VRR, physical presentation
+latency, or power consumption. Repeat runs and report their range. `--no-trace`
+disables render summaries for an instrumentation-overhead comparison. Render
+reports can straddle stage boundaries; do not assign a report's percentiles to a
+stage unless its complete interval belongs to that stage.
+
+Profile a supervised shell on a disposable Wayland host:
+
+```sh
+python3 scripts/profile-shell.py --binary target/release/ferese \
+    --shell target/release/ferese-shell --ctl target/release/feresectl \
+    --host-socket /path/to/private/wayland-socket --output /tmp/ferese-shell-profile
+```
+
+The new output directory retains logs and stage samples for the compositor and
+shell. After warmup, the default stages measure 30 seconds of bar idle, 30
+seconds of launcher open/close transitions, and 10 seconds of post-launcher
+idle. The launcher uses its empty query; this does not measure file indexing.
+Use a private host without interactive input, and report its renderer and output
+geometry. Nested results do not establish native display or power behavior.
+
+The isolated file-indexer profile uses only temporary repositories:
+
+```sh
+cargo test --release --locked -p ferese-shell launcher::files::profile::profile_build_churn -- --exact --ignored --nocapture --test-threads=1
+```
+
+Compare `FERESE_INDEX_PROFILE_WATCH=0` and `1`, and
+`FERESE_INDEX_PROFILE_TOPOLOGY=home` and `repo`. Optional
+`FERESE_INDEX_PROFILE_SEED_FILES=10000` and
+`FERESE_INDEX_PROFILE_DIRECTORY_CHURN=1` measure directory-cleanup scaling in a
+populated index. Writer cost is included in process CPU; the paired watcher-off
+case and calling-thread CPU help distinguish it from background work. Heap
+profilers are useful for allocation attribution, but their instrumented timings
+must not be compared with native timings. RSS or allocator retention alone does
+not establish a leak.
+
 Set `FERESE_TRACE_PERFORMANCE=1` when starting a test compositor to enable render
 summaries. `average_render_us` covers all damaged render attempts in the report
 interval. The p95/p99 values cover only the latest `percentile_samples` frames,
@@ -242,6 +364,38 @@ DMA-BUF and forced SHM. Include input/layout and capture-completion durations,
 texture allocations, damaged pixels, CPU/GPU time, and presentation timestamps.
 
 ## Capture and DRM failure checks
+
+To diagnose a difference between an ordinary screenshot and a physical display,
+capture the primary swapchain used by the next successfully presented DRM frame:
+
+```sh
+feresectl screenshot --primary-output HDMI-A-1 > primary-buffer.png
+```
+
+This opt-in diagnostic reads the actual framebuffer after its page flip and render
+fence, without recomposing the desktop, forcing damage, or changing scanout policy.
+The PNG preserves native framebuffer dimensions and coordinates: no crop, scaling,
+or output rotation is applied. A hardware cursor is a separate plane and will not
+appear. Hardware color processing and transformations inside the monitor happen
+after this buffer and are outside the diagnostic.
+
+Use a composed desktop with changing visible content. An unchanged frame returns
+an explicit error; change visible content and retry. Direct scanout also returns an
+error rather than switching the output to composition. The command requires a DRM
+session and the same capture permission as ordinary screenshots. It rejects scenes
+with capture exclusions, and uses the existing screenshot timeout, memory budget,
+session-lock cancellation, private PNG staging, and encoding worker. Changes to
+the output mode, scale, transform, or capture privacy invalidate an in-flight dump.
+Older compositors reject its dedicated IPC command instead of returning an ordinary
+screenshot that could be mistaken for a primary-buffer dump.
+
+The opt-in GPU test checks asymmetric corners and every intervening pixel through
+a real DMA-BUF-backed framebuffer with allocatable renderer-supported modifiers,
+including orientation and BGRA channel order:
+
+```sh
+cargo test -p ferese primary_dmabuf_readback_preserves_asymmetric_edges_and_channels -- --ignored
+```
 
 The compositor tests cover screenshot admission across requests, cancellation
 while buffers remain owned, staging-file cleanup, activation serials, child
