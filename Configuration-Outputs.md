@@ -200,6 +200,14 @@ respecting sleep inhibitors. `lid-policy="ignore"` disables this behavior for
 the selected profile. Resume reads lid state from logind, with ACPI fallback,
 before reconciling fresh hardware. Ferese releases its logind lid inhibitor on
 session pause, so logind handles the lid while another session or TTY is active.
+
+To request suspend followed by hibernation instead of ordinary suspend, set
+`FERESE_LID_ACTION=suspend-then-hibernate` in the environment before starting
+Ferese. This uses logind's `SuspendThenHibernate` method and requires support and
+hibernation setup in your login and power services. An unset or other value keeps
+ordinary suspend. This setting affects Ferese's lid requests while its session is
+active; logind controls lid handling after the session is paused.
+
 Workspaces keep their home output and return when it reconnects, unless you
 reassigned or deleted them after evacuation. Floating
 windows are remapped and clamped to the surviving display.

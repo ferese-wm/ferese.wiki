@@ -161,6 +161,13 @@ The authentication agent registers for the login session, so requests from deskt
 apps use the Ferese dialog. Remove other polkit agents from your Ferese autostart
 configuration to avoid competing session registrations.
 
+The same installer supports systems without systemd, including Void/runit.
+It bundles the systemd user units for portability, but the session uses them only
+when a user manager is reachable. Otherwise, desktop services activate directly
+through the session D-Bus. User setup also skips the systemd reload when no user
+manager is available. Previously installed Void releases without unit files remain
+valid for upgrades and rollback.
+
 ### Initial configuration
 
 Activities setup creates a config file if one doesn't exist. You can edit that
@@ -328,9 +335,10 @@ python3 scripts/installer/install.py user-setup
 ```
 
 This backs up the exact old development portal override when present and reloads
-user systemd configuration. It preserves custom overrides and does not restart the
-running desktop or portal. It also installs the detected shell's Activities hook
-and performs first-time Activities configuration if needed. See
+user systemd configuration when a user manager is available. It preserves custom
+overrides and does not restart the running desktop or portal. It also installs
+the detected shell's Activities hook and performs first-time Activities
+configuration if needed. See
 [existing installations](https://github.com/ferese-wm/ferese/wiki/Live-Activities#existing-installations) for details.
 
 Installer options:
